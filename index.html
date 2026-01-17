@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Scroll Reveal</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Intro -->
+    <section class="intro">
+        <h1>THE COLLECTION</h1>
+        <p>Scroll to explore</p>
+    </section>
+
+    <!-- Pinned Wrapper -->
+    <div class="pin-wrapper">
+        <div class="slides-container">
+
+            <!-- Slide 1 -->
+            <div class="slide" id="slide-1">
+                <div class="svg-container">
+                    <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+                        <defs>
+                            <mask id="mask-1" x="0" y="0" width="100%" height="100%">
+                                <rect class="mask-bg" x="0" y="0" width="100%" height="100%" fill="black" />
+                                <text class="mask-text" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
+                                    fill="white">
+                                    PREMIUM
+                                </text>
+                            </mask>
+                        </defs>
+                        <image class="reveal-image" xlink:href="images/8.jpeg" width="100%" height="100%"
+                            mask="url(#mask-1)" preserveAspectRatio="xMidYMid slice" />
+                        <text class="text-stroke" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle">
+                            PREMIUM
+                        </text>
+                    </svg>
+                </div>
+                <div class="caption">
+                    <h2>THE BEGINNING</h2>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide" id="slide-2">
+                <div class="svg-container">
+                    <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+                        <defs>
+                            <mask id="mask-2" x="0" y="0" width="100%" height="100%">
+                                <rect class="mask-bg" x="0" y="0" width="100%" height="100%" fill="black" />
+                                <text class="mask-text" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
+                                    fill="white">
+                                    VISION
+                                </text>
+                            </mask>
+                        </defs>
+                        <image class="reveal-image" xlink:href="images/3.jpeg" width="100%" height="100%"
+                            mask="url(#mask-2)" preserveAspectRatio="xMidYMid slice" />
+                        <text class="text-stroke" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle">
+                            VISION
+                        </text>
+                    </svg>
+                </div>
+                <div class="caption">
+                    <h2
+                        style="background: linear-gradient(to right, #ff4500, #000000); -webkit-background-clip: text; -webkit-text-fill-color: transparent; display: inline-block;">
+                        PURE AESTHETICS</h2>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide" id="slide-3">
+                <div class="svg-container">
+                    <svg viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+                        <defs>
+                            <mask id="mask-3" x="0" y="0" width="100%" height="100%">
+                                <rect class="mask-bg" x="0" y="0" width="100%" height="100%" fill="black" />
+                                <text class="mask-text" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle"
+                                    fill="white">
+                                    FUTURE
+                                </text>
+                            </mask>
+                        </defs>
+                        <image class="reveal-image" xlink:href="images/naruto1.jpg" width="100%" height="100%"
+                            mask="url(#mask-3)" preserveAspectRatio="xMidYMid slice" />
+                        <text class="text-stroke" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle">
+                            FUTURE
+                        </text>
+                    </svg>
+                </div>
+                <div class="caption">
+                    <h2>HORIZONS</h2>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Outro -->
+    <section class="outro">
+        <h2>THE END</h2>
+    </section>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
